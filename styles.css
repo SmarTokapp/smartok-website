@@ -265,6 +265,38 @@ ul {
     display: none;
 }
 
+.nav-scrollpulse {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-cyan), #ff2e63);
+    box-shadow: 0 0 8px var(--accent-cyan);
+    animation: navPulse 1.8s ease-in-out infinite;
+    flex-shrink: 0;
+}
+
+.nav-pulse-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 20px;
+    color: #0a0a0f;
+    background: linear-gradient(90deg, var(--accent-cyan), #ff2e63);
+    white-space: nowrap;
+    line-height: 1.4;
+}
+
+@keyframes navPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.8); }
+}
+
 .nav-share-btn {
     background: none;
     border: none;
@@ -426,6 +458,35 @@ ul {
     border-color: var(--accent-cyan);
     color: var(--accent-cyan);
     transform: translateY(-3px);
+}
+
+.btn-scrollpulse {
+    background: rgba(10, 10, 15, 0.6);
+    color: var(--text-primary);
+    border: 1px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.btn-scrollpulse::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(90deg, #00f0ff, #ff2e63);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.btn-scrollpulse:hover {
+    color: var(--accent-cyan);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(0, 240, 255, 0.22), 0 0 24px rgba(255, 46, 99, 0.18);
 }
 
 /* ===== HERO PROMO VIDEO ===== */
@@ -1110,6 +1171,10 @@ ul {
         display: block;
         width: 100%;
         text-align: center;
+    }
+
+    .nav-links .nav-scrollpulse {
+        justify-content: center;
     }
 
     .nav-links .nav-share-btn {
