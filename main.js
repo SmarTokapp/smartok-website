@@ -1058,16 +1058,38 @@
         if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
     }
 
-    // Pointer tracking — pointermove covers mouse, pen, and touch-drag.
-    section.addEventListener('pointermove', function (e) {
+    // Pointer tracking — one handler fed by pointermove (mouse/pen/touch-drag),
+    // with mousemove + touchstart/touchmove fallbacks for older engines.
+    function onMove(clientX, clientY) {
         var rect = section.getBoundingClientRect();
-        pointer.tx = e.clientX - rect.left;
-        pointer.ty = e.clientY - rect.top;
+        pointer.tx = clientX - rect.left;
+        pointer.ty = clientY - rect.top;
         pointer.inside = true;
+    }
+    section.addEventListener('pointermove', function (e) {
+        onMove(e.clientX, e.clientY);
     });
     section.addEventListener('pointerleave', function () {
         pointer.inside = false;
     });
+    section.addEventListener('pointercancel', function () {
+        pointer.inside = false;
+    });
+    section.addEventListener('mousemove', function (e) {
+        onMove(e.clientX, e.clientY);
+    });
+    section.addEventListener('touchstart', function (e) {
+        if (e.touches.length) onMove(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+    section.addEventListener('touchmove', function (e) {
+        if (e.touches.length) onMove(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+
+    function inView() {
+        var r = section.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        return r.bottom > 0 && r.top < vh;
+    }
 
     // Pause the loop entirely when the section is scrolled off-screen.
     if ('IntersectionObserver' in window) {
@@ -1080,14 +1102,46 @@
         start();
     }
 
+    // Resize handling: ResizeObserver catches content-driven size changes
+    // (images, webfonts, injected slides/iframes) that window 'resize' never
+    // fires for — the original bug that left the canvas at a stale/0 size.
     var resizeTimer = null;
-    window.addEventListener('resize', function () {
+    function scheduleResize() {
         clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(function () { resize(); seedSparks(); }, 150);
+        resizeTimer = setTimeout(function () {
+            var r = section.getBoundingClientRect();
+            if (r.width > 0 && r.height > 0) { resize(); seedSparks(); }
+        }, 120);
+    }
+    if ('ResizeObserver' in window) {
+        var ro = new ResizeObserver(scheduleResize);
+        ro.observe(section);
+        ro.observe(fxLayer);
+    }
+    window.addEventListener('resize', scheduleResize);
+    window.addEventListener('orientationchange', scheduleResize);
+    if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', scheduleResize);
+    }
+
+    // Recover on bfcache restores / tab re-activation: re-measure and make
+    // sure the loop is running whenever the section is actually on screen.
+    function kick() {
+        var r = section.getBoundingClientRect();
+        if (r.width <= 0 || r.height <= 0) return;
+        resize();
+        seedSparks();
+        pointer.x = pointer.tx = centerX;
+        pointer.y = pointer.ty = centerY;
+        if (inView()) start();
+    }
+    window.addEventListener('pageshow', kick);
+    document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) kick();
     });
 
-    resize();
-    seedSparks();
-    pointer.x = pointer.tx = centerX;
-    pointer.y = pointer.ty = centerY;
+    // Immediate first pass: measure + seed + start synchronously so the FX
+    // renders on first visit, then let ResizeObserver refine as content loads.
+    kick();
+    scheduleResize();
 })();
