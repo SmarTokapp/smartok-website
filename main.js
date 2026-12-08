@@ -329,6 +329,50 @@
         });
     }
 
+    // Swap a card's <video> to a first-frame preview: preload metadata and
+    // point at the CloudFront MP4 with a #t=0.1 fragment so mobile browsers
+    // (Android Chrome / iOS Safari) decode and paint frame one instead of
+    // leaving a black box when no poster is available.
+    function useVideoFramePreview(videoEl, videoUrl) {
+        if (!videoEl || !videoUrl) return false;
+        var src = videoUrl.indexOf('#') === -1 ? videoUrl + '#t=0.1' : videoUrl;
+        videoEl.setAttribute('preload', 'metadata');
+        videoEl.setAttribute('src', src);
+        videoEl.load();
+        return true;
+    }
+
+    // Last-resort card visual: a branded gradient tile so a card NEVER
+    // renders as a solid black rectangle (dead/missing video metadata).
+    function showCardFallback(card, videoEl, title) {
+        if (videoEl && videoEl.parentNode === card) card.removeChild(videoEl);
+        if (card.querySelector('.video-card-fallback')) return;
+        var fb = document.createElement('div');
+        fb.className = 'video-card-fallback';
+        var img = document.createElement('img');
+        img.src = 'assets/logo.png';
+        img.alt = 'SmarTok';
+        var label = document.createElement('span');
+        label.className = 'vcf-title';
+        label.textContent = title || '';
+        fb.appendChild(img);
+        fb.appendChild(label);
+        card.insertBefore(fb, card.firstChild);
+    }
+
+    // Verify a thumbnail URL actually loads before using it as the poster —
+    // CDN 404s or blocked hosts would otherwise leave the black <video>.
+    function usePosterIfValid(videoEl, thumbUrl, videoUrl, card, title) {
+        var probe = new Image();
+        probe.onload = function () { videoEl.poster = thumbUrl; };
+        probe.onerror = function () {
+            if (!useVideoFramePreview(videoEl, videoUrl)) {
+                showCardFallback(card, videoEl, title);
+            }
+        };
+        probe.src = thumbUrl;
+    }
+
     function loadSmarTokVideos() {
         var container = document.getElementById('videos-container');
         if (!container) return;
@@ -367,11 +411,25 @@
                     // Resolve metadata — card shows the CloudFront thumbnail once fetched
                     if (videoId) {
                         fetchSmarTokVideoMeta(videoId).then(function (meta) {
-                            if (!meta) return;
+                            if (!meta) {
+                                // Video record is gone (404) — never leave a black box.
+                                showCardFallback(card, videoEl, video.title);
+                                return;
+                            }
                             videoData[index].meta = meta;
-                            if (meta.thumbnail_url) videoEl.poster = meta.thumbnail_url;
                             if (meta.video_url) videoEl.setAttribute('data-video-url', meta.video_url);
+                            if (meta.thumbnail_url) {
+                                usePosterIfValid(videoEl, meta.thumbnail_url, meta.video_url, card, video.title);
+                            } else {
+                                // No poster — fall back to the video's first frame.
+                                if (!useVideoFramePreview(videoEl, meta.video_url)) {
+                                    showCardFallback(card, videoEl, video.title);
+                                }
+                            }
                         });
+                    } else {
+                        // Unresolvable share link — branded placeholder, not black.
+                        showCardFallback(card, videoEl, video.title);
                     }
 
                     // Invisible overlay to intercept clicks before the video element can
@@ -448,6 +506,7 @@
         metaPromise.then(function (meta) {
             if (!meta || !meta.video_url) {
                 console.warn('[SmarTok Videos] No playable source for slide', slideIndex);
+                showModalFallback(slide, (videoData[slideIndex] || {}).title);
                 return;
             }
             if (entry && !entry.meta) entry.meta = meta;
@@ -455,6 +514,22 @@
             videoEl.src = meta.video_url;
             startPlayback();
         });
+    }
+
+    // Branded "unavailable" panel for modal slides whose video record is gone —
+    // keeps the feed from showing a black rectangle.
+    function showModalFallback(slide, title) {
+        if (!slide || slide.querySelector('.video-modal-fallback')) return;
+        var fb = document.createElement('div');
+        fb.className = 'video-modal-fallback';
+        var img = document.createElement('img');
+        img.src = 'assets/logo.png';
+        img.alt = 'SmarTok';
+        var label = document.createElement('span');
+        label.textContent = title || 'SmarTok';
+        fb.appendChild(img);
+        fb.appendChild(label);
+        slide.appendChild(fb);
     }
 
     // Deactivate a slide's <video>: pause playback (keeps buffer for instant resume)
