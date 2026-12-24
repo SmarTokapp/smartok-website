@@ -1871,3 +1871,11 @@ html[dir="rtl"] .hero-actions {
     .faq-item { padding: 16px 18px; }
     .faq-item summary { font-size: 0.95rem; }
 }
+
+.faq-item p a {
+    color: #22d3ee;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(34,211,238,0.35);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+.faq-item p a:hover { color: #67e8f9; border-bottom-color: #67e8f9; }
