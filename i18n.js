@@ -13,6 +13,10 @@ var SmarTokI18n = (function () {
 
     var translations = {
         en: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Frequently Asked Questions',
+            'faq.q1': 'What is SmarTok (Smart Tok)?',
+            'faq.a1': 'SmarTok — also searched as Smart Tok — is a video learning hub that fights doomscrolling with short educational videos, an AI tutor, 1v1 brain games, deep-dive articles and focus tools.',
             'nav.features': 'Features',
             'nav.showcase': 'Showcase',
             'nav.videos': 'Latest Content',
@@ -79,6 +83,10 @@ var SmarTokI18n = (function () {
         },
 
         es: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Preguntas frecuentes',
+            'faq.q1': '¿Qué es SmarTok (Smart Tok)?',
+            'faq.a1': 'SmarTok — también buscado como Smart Tok — es un hub de aprendizaje en vídeo que combate el doomscrolling con vídeos educativos cortos, un tutor de IA, juegos mentales 1v1, artículos profundos y herramientas de concentración.',
             'nav.features': 'Características',
             'nav.showcase': 'Galería',
             'nav.videos': 'Último Contenido',
@@ -145,6 +153,10 @@ var SmarTokI18n = (function () {
         },
 
         fr: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Questions fréquentes',
+            'faq.q1': 'Qu’est-ce que SmarTok (Smart Tok) ?',
+            'faq.a1': 'SmarTok — aussi recherché sous le nom Smart Tok — est un hub d’apprentissage vidéo qui combat le défilement compulsif avec des vidéos éducatives courtes, un tuteur IA, des jeux mentaux 1v1, des articles approfondis et des outils de concentration.',
             'nav.features': 'Fonctionnalités',
             'nav.showcase': 'Vitrine',
             'nav.videos': 'Dernier Contenu',
@@ -211,6 +223,10 @@ var SmarTokI18n = (function () {
         },
 
         de: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Häufige Fragen',
+            'faq.q1': 'Was ist SmarTok (Smart Tok)?',
+            'faq.a1': 'SmarTok — auch als Smart Tok gesucht — ist ein Video-Lernhub, der Doomscrolling mit kurzen Bildungsvideos, einem KI-Tutor, 1v1-Denkspielen, tiefgehenden Artikeln und Fokus-Tools bekämpft.',
             'nav.features': 'Funktionen',
             'nav.showcase': 'Showcase',
             'nav.videos': 'Neueste Inhalte',
@@ -277,6 +293,10 @@ var SmarTokI18n = (function () {
         },
 
         pt: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Perguntas frequentes',
+            'faq.q1': 'O que é o SmarTok (Smart Tok)?',
+            'faq.a1': 'SmarTok — também pesquisado como Smart Tok — é um hub de aprendizagem em vídeo que combate o doomscrolling com vídeos educativos curtos, um tutor de IA, jogos mentais 1v1, artigos aprofundados e ferramentas de foco.',
             'nav.features': 'Recursos',
             'nav.showcase': 'Vitrine',
             'nav.videos': 'Conteúdo Recente',
@@ -343,6 +363,10 @@ var SmarTokI18n = (function () {
         },
 
         it: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'Domande frequenti',
+            'faq.q1': 'Che cos’è SmarTok (Smart Tok)?',
+            'faq.a1': 'SmarTok — cercato anche come Smart Tok — è un hub di apprendimento video che combatte il doomscrolling con video educativi brevi, un tutor IA, giochi mentali 1v1, articoli approfonditi e strumenti per la concentrazione.',
             'nav.features': 'Funzionalità',
             'nav.showcase': 'Showcase',
             'nav.videos': 'Ultimi Contenuti',
@@ -409,6 +433,10 @@ var SmarTokI18n = (function () {
         },
 
         ja: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'よくある質問',
+            'faq.q1': 'SmarTok（Smart Tok）とは？',
+            'faq.a1': 'SmarTok（Smart Tokとしても検索されます）は、短い教育動画、AIチューター、1対1の頭脳ゲーム、深掘り記事、集中ツールで無限スクロールを防ぐ動画学習ハブです。',
             'nav.features': '機能',
             'nav.showcase': 'ショーケース',
             'nav.videos': '最新コンテンツ',
@@ -475,6 +503,10 @@ var SmarTokI18n = (function () {
         },
 
         zh: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': '常见问题',
+            'faq.q1': '什么是 SmarTok（Smart Tok）？',
+            'faq.a1': 'SmarTok（也可搜索为 Smart Tok）是一个视频学习中心，通过短教育视频、AI 导师、1v1 脑力游戏、深度文章和专注工具来对抗无意义刷屏。',
             'nav.features': '功能',
             'nav.showcase': '展示',
             'nav.videos': '最新内容',
@@ -541,6 +573,10 @@ var SmarTokI18n = (function () {
         },
 
         ar: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'الأسئلة الشائعة',
+            'faq.q1': 'ما هو SmarTok (Smart Tok)؟',
+            'faq.a1': 'SmarTok — الذي يُبحث عنه أيضًا باسم Smart Tok — هو مركز تعلم بالفيديو يحارب التمرير اللانهائي بمقاطع تعليمية قصيرة، ومدرس ذكاء اصطناعي، وألعاب ذهنية 1 ضد 1، ومقالات معمقة، وأدوات للتركيز.',
             'nav.features': 'الميزات',
             'nav.showcase': 'معرض',
             'nav.videos': 'أحدث المحتوى',
@@ -607,6 +643,10 @@ var SmarTokI18n = (function () {
         },
 
         hi: {
+            'nav.smartpost': 'SmartPost',
+            'faq.title': 'अक्सर पूछे जाने वाले प्रश्न',
+            'faq.q1': 'SmarTok (Smart Tok) क्या है?',
+            'faq.a1': 'SmarTok — जिसे Smart Tok के रूप में भी खोजा जाता है — एक वीडियो लर्निंग हब है जो छोटे शैक्षिक वीडियो, AI ट्यूटर, 1v1 ब्रेन गेम्स, गहन लेखों और फ़ोकस टूल्स से डूमस्क्रॉलिंग से लड़ता है।',
             'nav.features': 'विशेषताएँ',
             'nav.showcase': 'शोकेस',
             'nav.videos': 'नवीनतम सामग्री',
@@ -777,6 +817,13 @@ var SmarTokI18n = (function () {
         return currentLang;
     }
 
+    function register(lang, dict) {
+        if (!dict) return;
+        if (!translations[lang]) translations[lang] = {};
+        Object.keys(dict).forEach(function (k) { translations[lang][k] = dict[k]; });
+        applyTranslations(currentLang);
+    }
+
     function t(key) {
         var dict = translations[currentLang] || translations['en'];
         return dict[key] || translations['en'][key] || '';
@@ -854,6 +901,7 @@ var SmarTokI18n = (function () {
         setLanguage: setLanguage,
         getCurrentLang: getCurrentLang,
         t: t,
-        supportedLangs: SUPPORTED_LANGS
+        supportedLangs: SUPPORTED_LANGS,
+        register: register
     };
 })();
