@@ -1857,3 +1857,17 @@ html[dir="rtl"] .hero-actions {
     line-height: 1.65;
     font-size: 0.95rem;
 }
+
+.faq-item { transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease; }
+.faq-item:hover {
+    border-color: rgba(34,211,238,0.35);
+    box-shadow: 0 0 18px rgba(34,211,238,0.08), inset 0 0 12px rgba(34,211,238,0.03);
+    background: rgba(255,255,255,0.055);
+}
+.faq-item summary { transition: color 0.2s ease; }
+.faq-item summary:hover { color: #22d3ee; }
+@media (max-width: 600px) {
+    .faq-section { padding: 56px 16px; }
+    .faq-item { padding: 16px 18px; }
+    .faq-item summary { font-size: 0.95rem; }
+}
