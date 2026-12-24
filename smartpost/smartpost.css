@@ -1,0 +1,129 @@
+/* ===== SmartPost Hub & Guides — dark neon theme ===== */
+.sp-body {
+    background: radial-gradient(1200px 600px at 80% -10%, rgba(124,58,237,0.18), transparent 60%),
+                radial-gradient(900px 500px at 10% 110%, rgba(34,211,238,0.12), transparent 60%),
+                #07070f;
+    color: #e8e8f2;
+    font-family: 'Inter', system-ui, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+.sp-nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(14px);
+    background: rgba(7,7,15,0.75);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.sp-nav-inner {
+    max-width: 1080px; margin: 0 auto; padding: 14px 24px;
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+}
+.sp-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 800; font-size: 1.15rem; }
+.sp-logo img { width: 34px; height: 34px; border-radius: 9px; }
+.sp-logo .acc { color: #22d3ee; }
+.sp-nav-links { display: flex; gap: 18px; align-items: center; margin-left: auto; flex-wrap: wrap; }
+.sp-nav-links a { color: #b9b9d0; text-decoration: none; font-size: 0.92rem; font-weight: 500; }
+.sp-nav-links a:hover { color: #22d3ee; }
+.sp-nav-links a.active { color: #a78bfa; }
+.sp-cta {
+    background: linear-gradient(90deg, #7c3aed, #0891b2);
+    color: #fff !important; padding: 8px 16px; border-radius: 999px; font-weight: 600;
+}
+.lang-selector { position: relative; }
+.lang-trigger {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    color: #e8e8f2; border-radius: 10px; padding: 8px 12px; cursor: pointer;
+    display: flex; align-items: center; gap: 8px; font-size: 0.9rem;
+}
+.lang-dropdown {
+    display: none; position: absolute; right: 0; top: calc(100% + 8px);
+    background: #12121f; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px;
+    min-width: 180px; padding: 6px; z-index: 60; box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+.lang-selector.open .lang-dropdown { display: block; }
+.lang-option {
+    display: flex; align-items: center; gap: 10px; width: 100%;
+    background: none; border: none; color: #d5d5e6; padding: 9px 12px;
+    border-radius: 8px; cursor: pointer; font-size: 0.9rem; text-align: left;
+}
+.lang-option:hover, .lang-option.active { background: rgba(124,58,237,0.18); color: #fff; }
+
+.sp-wrap { max-width: 860px; margin: 0 auto; padding: 64px 24px 96px; }
+.sp-kicker {
+    display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: #22d3ee; border: 1px solid rgba(34,211,238,0.35);
+    padding: 5px 14px; border-radius: 999px; margin-bottom: 18px;
+}
+.sp-h1 {
+    font-size: clamp(1.9rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15;
+    margin: 0 0 14px;
+    background: linear-gradient(90deg, #a78bfa, #22d3ee);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.sp-sub { color: #a8a8c0; font-size: 1.05rem; line-height: 1.7; max-width: 640px; margin-bottom: 40px; }
+
+.sp-tabs { display: flex; gap: 10px; margin-bottom: 36px; flex-wrap: wrap; }
+.sp-tab {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+    color: #c9c9de; padding: 10px 20px; border-radius: 999px; cursor: pointer;
+    font-size: 0.92rem; font-weight: 600; font-family: inherit;
+}
+.sp-tab.active { background: linear-gradient(90deg, rgba(124,58,237,0.35), rgba(8,145,178,0.35)); border-color: rgba(167,139,250,0.5); color: #fff; }
+.sp-pane { display: none; }
+.sp-pane-title { font-size: 1.4rem; color: #fff; margin: 0 0 18px; }
+.sp-pane.active { display: block; }
+
+.sp-card {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 16px; padding: 20px 24px; margin-bottom: 14px;
+}
+.sp-card h3 { margin: 0 0 8px; font-size: 1.02rem; color: #fff; }
+.sp-card p { margin: 0; color: #a8a8c0; line-height: 1.65; font-size: 0.95rem; }
+.sp-card a { color: #22d3ee; }
+.sp-feature-name { color: #a78bfa; font-weight: 700; }
+.sp-tag {
+    display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: #fbbf24; margin-bottom: 6px;
+}
+.sp-guide-grid { display: grid; gap: 16px; }
+@media (min-width: 720px) { .sp-guide-grid { grid-template-columns: repeat(3, 1fr); } }
+.sp-guide {
+    display: flex; flex-direction: column; gap: 8px; text-decoration: none;
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 16px; padding: 22px; transition: border-color .2s, transform .2s;
+}
+.sp-guide:hover { border-color: rgba(34,211,238,0.45); transform: translateY(-2px); }
+.sp-guide h3 { margin: 0; color: #fff; font-size: 1.02rem; line-height: 1.4; }
+.sp-guide p { margin: 0; color: #a8a8c0; font-size: 0.9rem; line-height: 1.6; }
+.sp-guide .go { color: #22d3ee; font-size: 0.85rem; font-weight: 600; margin-top: auto; }
+
+/* article pages */
+.sp-article h2 { font-size: 1.35rem; margin: 44px 0 12px; color: #fff; }
+.sp-article h2:first-of-type { margin-top: 8px; }
+.sp-article p, .sp-article li { color: #c4c4da; line-height: 1.75; font-size: 1rem; }
+.sp-article ul { padding-left: 22px; }
+.sp-article li { margin-bottom: 8px; }
+.sp-article a { color: #22d3ee; }
+.sp-faq details {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 12px; padding: 16px 20px; margin-bottom: 10px;
+}
+.sp-faq summary { cursor: pointer; font-weight: 600; color: #e8e8f2; }
+.sp-faq details p { margin: 10px 0 0; color: #a8a8c0; }
+.sp-cta-box {
+    margin-top: 48px; padding: 26px; border-radius: 18px; text-align: center;
+    background: linear-gradient(135deg, rgba(124,58,237,0.22), rgba(8,145,178,0.18));
+    border: 1px solid rgba(167,139,250,0.3);
+}
+.sp-cta-box p { color: #c9c9de; margin: 0 0 16px; }
+.sp-btn {
+    display: inline-block; background: linear-gradient(90deg, #7c3aed, #0891b2);
+    color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 999px;
+}
+.sp-crumbs { font-size: 0.85rem; color: #8a8aa5; margin-bottom: 26px; }
+.sp-crumbs a { color: #a8a8c0; text-decoration: none; }
+.sp-crumbs a:hover { color: #22d3ee; }
+.sp-footer {
+    border-top: 1px solid rgba(255,255,255,0.07); padding: 28px 24px; text-align: center;
+    color: #8a8aa5; font-size: 0.85rem;
+}
