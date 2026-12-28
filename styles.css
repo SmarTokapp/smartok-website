@@ -186,6 +186,7 @@ ul {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 32px;
 }
 
 .nav-logo {
@@ -215,11 +216,12 @@ ul {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 36px;
+    gap: 24px;
+    flex-shrink: 0;
 }
 
 .nav-links a {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 500;
     color: var(--text-secondary);
     transition: var(--transition-fast);
@@ -247,7 +249,7 @@ ul {
 }
 
 .nav-cta {
-    padding: 10px 24px;
+    padding: 9px 20px;
     border-radius: 50px;
     background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
     color: #000 !important;
@@ -982,6 +984,24 @@ ul {
     font-size: 0.9rem;
     color: var(--text-muted);
     margin-top: 4px;
+}
+
+.about-hub-link {
+    margin-top: 32px;
+    font-size: 0.98rem;
+}
+
+.about-hub-link a {
+    color: var(--accent-cyan);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 243, 255, 0.35);
+    transition: var(--transition-fast);
+}
+
+.about-hub-link a:hover {
+    color: var(--text-primary);
+    border-bottom-color: var(--text-primary);
 }
 
 /* ===== FOOTER ===== */
