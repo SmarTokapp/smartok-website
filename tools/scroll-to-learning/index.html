@@ -26,6 +26,18 @@
         ]
     }
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Home","item":"https://smartok.app/"},
+            {"@type":"ListItem","position":2,"name":"Learning Hub","item":"https://smartok.app/hub/"},
+            {"@type":"ListItem","position":3,"name":"Tools","item":"https://smartok.app/tools/scroll-to-learning/"},
+            {"@type":"ListItem","position":4,"name":"Scroll-to-Learning Calculator","item":"https://smartok.app/tools/scroll-to-learning/"}
+        ]
+    }
+    </script>
 </head>
 <body class="hb-body">
 
@@ -52,79 +64,124 @@
     </nav>
 
     <main class="hb-wrap hb-article">
-        <a class="hb-back" href="/hub/">&larr; Learning Hub</a>
-        <div class="hb-crumbs"><a href="/hub/">Learning Hub</a> / <span>Scroll-to-Learning Calculator</span></div>
+        <a class="hb-back" href="/hub/" data-i18n="calc.back">&larr; Learning Hub</a>
+        <nav class="hb-crumbs" aria-label="Breadcrumb"><a href="/" data-i18n="hub.nav_home">Home</a> / <a href="/hub/" data-i18n="hub.nav_hub">Learning Hub</a> / <a href="/tools/scroll-to-learning/" data-i18n="hub.nav_tools">Tools</a> / <span data-i18n="calc.crumb">Scroll-to-Learning Calculator</span></nav>
 
-        <h1 class="hb-h1">Scroll-to-Learning Calculator</h1>
-        <p class="hb-sub">You already scroll. The only question is what it leaves behind. Slide to see what your daily scroll time becomes when every video teaches you something real.</p>
+        <h1 class="hb-h1" data-i18n="calc.h1">Scroll-to-Learning Calculator</h1>
+        <p class="hb-sub" data-i18n="calc.sub">You already scroll. The only question is what it leaves behind. Slide to see what your daily scroll time becomes when every video teaches you something real.</p>
 
         <div class="hb-calc">
             <div class="hb-calc-label">
-                <span>Your daily scrolling time</span>
+                <span data-i18n="calc.slider_label">Your daily scrolling time</span>
                 <span class="hb-calc-value" id="calcInput">1h 30m</span>
             </div>
-            <input type="range" class="hb-slider" id="scrollSlider" min="5" max="240" step="5" value="90" aria-label="Daily scrolling time in minutes">
+            <input type="range" class="hb-slider" id="scrollSlider" min="5" max="240" step="5" value="90" aria-label="Daily scrolling time in minutes" data-i18n-aria="calc.slider_aria">
             <div class="hb-slider-marks"><span>5m</span><span>1h</span><span>2h</span><span>3h</span><span>4h</span></div>
 
             <div class="hb-stats">
-                <div class="hb-stat"><span class="num" id="statDay">90</span><span class="lbl">educational videos per day</span></div>
-                <div class="hb-stat"><span class="num" id="statYear">32,850</span><span class="lbl">videos per year</span></div>
-                <div class="hb-stat"><span class="num" id="statLife">1,314,000</span><span class="lbl">videos in 40 years</span></div>
+                <div class="hb-stat"><span class="num" id="statDay">90</span><span class="lbl" data-i18n="calc.stat_day">educational videos per day</span></div>
+                <div class="hb-stat"><span class="num" id="statYear">32,850</span><span class="lbl" data-i18n="calc.stat_year">videos per year</span></div>
+                <div class="hb-stat"><span class="num" id="statLife">1,314,000</span><span class="lbl" data-i18n="calc.stat_life">videos in 40 years</span></div>
+            </div>
+
+            <h3 class="hb-section-title" style="margin-top:34px" data-i18n="calc.year_title">What that year looks like</h3>
+            <div class="hb-equiv">
+                <div class="hb-equiv-card"><span class="num" id="eqVideos">32,850</span><span class="lbl" data-i18n="calc.eq_videos">educational videos per year</span><span class="est" data-i18n="calc.estimate">estimate</span></div>
+                <div class="hb-equiv-card"><span class="num" id="eqTopics">10,950</span><span class="lbl" data-i18n="calc.eq_topics">new mini-topics per year</span><span class="est" data-i18n="calc.estimate">estimate</span></div>
+                <div class="hb-equiv-card"><span class="num" id="eqBooks">91</span><span class="lbl" data-i18n="calc.eq_books">books at ~6h each</span><span class="est" data-i18n="calc.estimate">estimate</span></div>
+                <div class="hb-equiv-card"><span class="num" id="eqCourses">14</span><span class="lbl" data-i18n="calc.eq_courses">full courses at ~40h each</span><span class="est" data-i18n="calc.estimate">estimate</span></div>
+                <div class="hb-equiv-card"><span class="num" id="eqLangs">0.9</span><span class="lbl" data-i18n="calc.eq_langs">languages at ~600h each</span><span class="est" data-i18n="calc.estimate">estimate</span></div>
+            </div>
+
+            <div class="hb-compare">
+                <h3 data-i18n="calc.compare_title">Your year vs. everyday life</h3>
+                <div class="hb-bar-row you">
+                    <span class="hb-bar-label" data-i18n="calc.bar_you">Your scroll</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-you" id="barYou"></div></div>
+                    <span class="hb-bar-val"><span id="valYou">548</span><span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
+                <div class="hb-bar-row">
+                    <span class="hb-bar-label" data-i18n="calc.bar_sleep">Sleeping</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-base" style="width:100%"></div></div>
+                    <span class="hb-bar-val">2,922<span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
+                <div class="hb-bar-row">
+                    <span class="hb-bar-label" data-i18n="calc.bar_work">Working</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-base" style="width:71.2%"></div></div>
+                    <span class="hb-bar-val">2,080<span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
+                <div class="hb-bar-row">
+                    <span class="hb-bar-label" data-i18n="calc.bar_exercise">Exercise</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-base" style="width:12.5%"></div></div>
+                    <span class="hb-bar-val">365<span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
+                <div class="hb-bar-row">
+                    <span class="hb-bar-label" data-i18n="calc.bar_cooking">Cooking</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-base" style="width:12.5%"></div></div>
+                    <span class="hb-bar-val">365<span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
+                <div class="hb-bar-row">
+                    <span class="hb-bar-label" data-i18n="calc.bar_reading">Reading</span>
+                    <div class="hb-bar-track"><div class="hb-bar hb-bar-base" style="width:6.3%"></div></div>
+                    <span class="hb-bar-val">183<span data-i18n="calc.unit_yr"> h / yr</span></span>
+                </div>
             </div>
 
             <div class="hb-topics" id="topicRow">
-                <span class="hb-topic">Science</span>
-                <span class="hb-topic">History</span>
-                <span class="hb-topic">Psychology</span>
-                <span class="hb-topic">Space</span>
-                <span class="hb-topic">The human body</span>
-                <span class="hb-topic">Geography</span>
+                <span class="hb-topic" data-i18n="calc.tp1">Science</span>
+                <span class="hb-topic" data-i18n="calc.tp2">History</span>
+                <span class="hb-topic" data-i18n="calc.tp3">Psychology</span>
+                <span class="hb-topic" data-i18n="calc.tp4">Space</span>
+                <span class="hb-topic" data-i18n="calc.tp5">The human body</span>
+                <span class="hb-topic" data-i18n="calc.tp6">Geography</span>
             </div>
             <p class="hb-note" id="topicNote">That's roughly <strong>~3,800 new mini-topics</strong> a year across science, history, psychology, space, the human body and more — versus the same minutes on an empty feed.</p>
 
             <div class="hb-share-row">
-                <button class="hb-btn" id="copyBtn" type="button">Copy result</button>
-                <button class="hb-btn ghost" id="shareBtn" type="button">Share</button>
+                <button class="hb-btn" id="copyBtn" type="button" data-i18n="calc.copy">Copy result</button>
+                <a class="hb-btn ghost" id="shareX" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer" data-i18n="calc.share_x">Share on X</a>
+                <button class="hb-btn ghost" id="shareBtn" type="button" data-i18n="calc.share">Share</button>
             </div>
             <p class="hb-note" id="copyStatus" aria-live="polite"></p>
         </div>
 
-        <h2>How the math works</h2>
-        <p>The estimate assumes an average SmarTok video lasts about 60 seconds — so each minute of scrolling equals roughly one video. Yearly and lifetime figures multiply by 365 days and a 40-year horizon. The "mini-topics" figure assumes roughly one genuinely new topic every three videos, which is conservative: most SmarTok clips teach one clear idea.</p>
-        <p>The point isn't that scrolling is bad — it's that the same thumb motion can either drain you or deposit knowledge. SmarTok (also searched as Smart Tok) is built so the second thing happens by default: every video answers a real curiosity, follows three rules — tell the truth, teach at least one thing, zero trash entertainment — and never shows you content engineered to keep you watching empty.</p>
+        <h2 data-i18n="calc.h2_math">How the math works</h2>
+        <p data-i18n="calc.p_math1">The estimate assumes an average SmarTok video lasts about 60 seconds — so each minute of scrolling equals roughly one video. Yearly and lifetime figures multiply by 365 days and a 40-year horizon. The "mini-topics" figure assumes roughly one genuinely new topic every three videos, which is conservative: most SmarTok clips teach one clear idea.</p>
+        <p data-i18n="calc.p_math2">The point isn't that scrolling is bad — it's that the same thumb motion can either drain you or deposit knowledge. SmarTok (also searched as Smart Tok) is built so the second thing happens by default: every video answers a real curiosity, follows three rules — tell the truth, teach at least one thing, zero trash entertainment — and never shows you content engineered to keep you watching empty.</p>
 
-        <h2>What changes when the feed teaches</h2>
+        <h2 data-i18n="calc.h2_changes">What changes when the feed teaches</h2>
         <ul>
-            <li><strong>Compounding curiosity.</strong> A fact learned in a 60-second clip becomes the question that pulls you into the next one — the feed becomes a trail instead of a slot machine.</li>
-            <li><strong>Zero wasted swipes.</strong> There is no filler. If a video doesn't teach or tell a true story, it doesn't pass review.</li>
-            <li><strong>Habits that stick.</strong> Streaks, SmartVaults and SmartMentor turn passive watching into a trackable learning routine.</li>
+            <li data-i18n-html="calc.li1"><strong>Compounding curiosity.</strong> A fact learned in a 60-second clip becomes the question that pulls you into the next one — the feed becomes a trail instead of a slot machine.</li>
+            <li data-i18n-html="calc.li2"><strong>Zero wasted swipes.</strong> There is no filler. If a video doesn't teach or tell a true story, it doesn't pass review.</li>
+            <li data-i18n-html="calc.li3"><strong>Habits that stick.</strong> Streaks, SmartVaults and SmartMentor turn passive watching into a trackable learning routine.</li>
         </ul>
 
-        <h2>Frequently asked questions</h2>
+        <h2 data-i18n="calc.faq_h">Frequently asked questions</h2>
         <div class="hb-faq">
-            <details open><summary>How is the scroll-to-learning estimate calculated?</summary><p>We assume an average SmarTok video lasts about 60 seconds, so each minute of scrolling equals roughly one video. Yearly and lifetime figures multiply that by 365 days and a 40-year horizon, and topics assume about one new mini-topic every three videos.</p></details>
-            <details><summary>Does scrolling on SmarTok actually teach me things?</summary><p>SmarTok's feed is built around short educational videos — psychology, science, history, curiosities and everyday explanations — each following three rules: tell the truth, teach at least one thing, and zero trash entertainment.</p></details>
-            <details><summary>Is the calculator free to use?</summary><p>Yes — the calculator is free, runs entirely in your browser, and requires no download or account.</p></details>
+            <details open><summary data-i18n="calc.faq_q1">How is the scroll-to-learning estimate calculated?</summary><p data-i18n="calc.faq_a1">We assume an average SmarTok video lasts about 60 seconds, so each minute of scrolling equals roughly one video. Yearly and lifetime figures multiply that by 365 days and a 40-year horizon, and topics assume about one new mini-topic every three videos.</p></details>
+            <details><summary data-i18n="calc.faq_q2">Does scrolling on SmarTok actually teach me things?</summary><p data-i18n="calc.faq_a2">SmarTok's feed is built around short educational videos — psychology, science, history, curiosities and everyday explanations — each following three rules: tell the truth, teach at least one thing, and zero trash entertainment.</p></details>
+            <details><summary data-i18n="calc.faq_q3">Is the calculator free to use?</summary><p data-i18n="calc.faq_a3">Yes — the calculator is free, runs entirely in your browser, and requires no download or account.</p></details>
         </div>
 
         <div class="hb-cta-box">
-            <p>Make the math real — download SmarTok free and turn your scroll into learning.</p>
-            <a class="hb-btn" href="https://play.google.com/store/apps/details?id=com.rios.smartok" target="_blank" rel="noopener">Get the App</a>
+            <p data-i18n="calc.cta_p">Make the math real — download SmarTok free and turn your scroll into learning.</p>
+            <a class="hb-btn" href="https://play.google.com/store/apps/details?id=com.rios.smartok" target="_blank" rel="noopener" data-i18n="hub.cta_btn">Get the App</a>
         </div>
     </main>
 
     <footer class="hb-footer">
         <span data-i18n="hub.footer">© 2026 SmarTok — Learn. Share. Grow.</span>
         <div style="margin-top:10px">
-            <a href="/hub/">Learning Hub</a>
-            <a href="/blog/">Blog</a>
-            <a href="/faq/">FAQ</a>
-            <a href="/about/">About</a>
+            <a href="/hub/" data-i18n="footer.hubLink">Learning Hub</a>
+            <a href="/blog/" data-i18n="footer.blogLink">Blog</a>
+            <a href="/faq/" data-i18n="footer.faqLink">FAQ</a>
+            <a href="/about/" data-i18n="footer.aboutUs">About</a>
         </div>
     </footer>
 
     <script src="../../i18n.js"></script>
     <script src="../../hub/hub-i18n.js"></script>
+    <script src="../../hub/hub-i18n-full.js"></script>
     <script>
     (function () {
         var slider = document.getElementById('scrollSlider');
@@ -135,15 +192,30 @@
         var topicNote = document.getElementById('topicNote');
         var copyBtn = document.getElementById('copyBtn');
         var shareBtn = document.getElementById('shareBtn');
+        var shareX = document.getElementById('shareX');
         var copyStatus = document.getElementById('copyStatus');
+        var barYou = document.getElementById('barYou');
+        var valYou = document.getElementById('valYou');
+        var eqVideos = document.getElementById('eqVideos');
+        var eqTopics = document.getElementById('eqTopics');
+        var eqBooks = document.getElementById('eqBooks');
+        var eqCourses = document.getElementById('eqCourses');
+        var eqLangs = document.getElementById('eqLangs');
 
+        function T(key) {
+            return (window.SmarTokI18n && SmarTokI18n.t) ? SmarTokI18n.t(key) : '';
+        }
         function fmtMin(mins) {
             var h = Math.floor(mins / 60), m = mins % 60;
             if (h && m) return h + 'h ' + m + 'm';
             if (h) return h + 'h';
             return m + 'm';
         }
-        function fmtNum(n) { return n.toLocaleString('en-US'); }
+        function numLocale() {
+            return (window.SmarTokI18n && SmarTokI18n.getCurrentLang) ? SmarTokI18n.getCurrentLang() : 'en';
+        }
+        function fmtNum(n) { return n.toLocaleString(numLocale()); }
+        function fmtDec(n) { return (Math.round(n * 10) / 10).toLocaleString(numLocale()); }
         function update() {
             var mins = parseInt(slider.value, 10);
             inputEl.textContent = fmtMin(mins);
@@ -151,37 +223,58 @@
             var perYear = perDay * 365;
             var perLife = perYear * 40;
             var topicsYear = Math.round(perYear / 3);
+            var hoursYear = perDay * 365 / 60;       // scroll hours per year
             dayEl.textContent = fmtNum(perDay);
             yearEl.textContent = fmtNum(perYear);
             lifeEl.textContent = fmtNum(perLife);
-            topicNote.innerHTML = "That's roughly <strong>~" + fmtNum(topicsYear) + " new mini-topics</strong> a year across science, history, psychology, space, the human body and more — versus the same minutes on an empty feed.";
+            eqVideos.textContent = fmtNum(perYear);
+            eqTopics.textContent = fmtNum(topicsYear);
+            eqBooks.textContent = fmtNum(Math.round(hoursYear / 6));
+            eqCourses.textContent = fmtNum(Math.round(hoursYear / 40));
+            eqLangs.textContent = fmtDec(hoursYear / 600);
+            var pct = Math.min(100, (hoursYear / 2922) * 100);
+            barYou.style.width = pct + '%';
+            valYou.textContent = fmtNum(Math.round(hoursYear));
+            var tpl = T('calc.topics_note_js') || '';
+            if (tpl) topicNote.innerHTML = tpl.replace('{topics}', fmtNum(topicsYear));
+            var shareTpl = T('calc.share_tpl') || '';
+            shareX.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(
+                shareTpl
+                    .replace('{time}', fmtMin(mins))
+                    .replace('{videos}', fmtNum(perYear))
+                    .replace('{life}', fmtNum(perLife))
+                    .replace('{url}', 'https://smartok.app/tools/scroll-to-learning/'));
         }
         slider.addEventListener('input', update);
+        document.addEventListener('smartok:languagechange', update);
         update();
 
         function resultText() {
             var mins = parseInt(slider.value, 10);
-            return 'My ' + fmtMin(mins) + '/day scroll on SmarTok ≈ ' + fmtNum(mins * 365) +
-                ' educational videos/year — ' + fmtNum(mins * 365 * 40) + ' in 40 years. ' +
-                'Try the calculator: https://smartok.app/tools/scroll-to-learning/';
+            var tpl = T('calc.share_tpl') || '';
+            return tpl
+                .replace('{time}', fmtMin(mins))
+                .replace('{videos}', fmtNum(mins * 365))
+                .replace('{life}', fmtNum(mins * 365 * 40))
+                .replace('{url}', 'https://smartok.app/tools/scroll-to-learning/');
         }
         copyBtn.addEventListener('click', function () {
             var text = resultText();
-            function done() { copyStatus.textContent = 'Result copied to clipboard.'; }
+            function done() { copyStatus.textContent = T('calc.copy_ok') || 'Result copied to clipboard.'; }
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(text).then(done, function () { fallback(); });
             } else { fallback(); }
             function fallback() {
                 var ta = document.createElement('textarea');
                 ta.value = text; document.body.appendChild(ta); ta.select();
-                try { document.execCommand('copy'); done(); } catch (e) { copyStatus.textContent = 'Copy failed — select and copy manually.'; }
+                try { document.execCommand('copy'); done(); } catch (e) { copyStatus.textContent = T('calc.copy_fail') || 'Copy failed — select and copy manually.'; }
                 document.body.removeChild(ta);
             }
         });
         shareBtn.addEventListener('click', function () {
             var text = resultText();
             if (navigator.share) {
-                navigator.share({ title: 'Scroll-to-Learning Calculator', text: text }).catch(function () {});
+                navigator.share({ title: T('calc.h1') || 'Scroll-to-Learning Calculator', text: text }).catch(function () {});
             } else {
                 copyBtn.click();
             }

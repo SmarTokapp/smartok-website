@@ -15,6 +15,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="hub.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Home","item":"https://smartok.app/"},
+            {"@type":"ListItem","position":2,"name":"Learning Hub","item":"https://smartok.app/hub/"}
+        ]
+    }
+    </script>
 </head>
 <body class="hb-body">
 
@@ -41,6 +51,7 @@
     </nav>
 
     <main class="hb-wrap">
+        <nav class="hb-crumbs" aria-label="Breadcrumb"><a href="/" data-i18n="hub.nav_home">Home</a> / <span data-i18n="hub.nav_hub">Learning Hub</span></nav>
         <span class="hb-kicker" data-i18n="hub.kicker">Learning Hub</span>
         <h1 class="hb-h1" data-i18n="hub.h1">Scroll less empty. Learn more.</h1>
         <p class="hb-sub" data-i18n="hub.sub">SmarTok isn't about blocking your phone — it's about upgrading what your thumb already does all day. Explore free tools, honest comparisons and the science of why 60 seconds of curiosity sticks.</p>
@@ -56,19 +67,19 @@
                 <span class="hb-tag violet" data-i18n="hub.t2_tag">Blog &amp; Guides</span>
                 <h3 data-i18n="hub.t2_t">Guides &amp; Honest Comparisons</h3>
                 <p data-i18n="hub.t2_d">Best short-video apps for learning in 2026, TikTok vs. SmarTok, blockers vs. better feeds, and the neuroscience of curiosity.</p>
-                <span class="go" data-i18n="hub.read">Read the guides →</span>
+                <span class="go" data-i18n="hub.read_guides">Read the guides →</span>
             </a>
             <a class="hb-card" href="/about/">
                 <span class="hb-tag" data-i18n="hub.t3_tag">Mission</span>
                 <h3 data-i18n="hub.t3_t">Why SmarTok Exists</h3>
                 <p data-i18n="hub.t3_d">"Scrolling isn't the enemy. What it leaves in your head is." The founder story behind dressing real knowledge in a fun, fast format.</p>
-                <span class="go" data-i18n="hub.read">Read the story →</span>
+                <span class="go" data-i18n="hub.read_story">Read the story →</span>
             </a>
             <a class="hb-card" href="/faq/">
                 <span class="hb-tag cyan" data-i18n="hub.t4_tag">FAQ</span>
                 <h3 data-i18n="hub.t4_t">Questions, Answered Straight</h3>
                 <p data-i18n="hub.t4_d">Is it free? Does it block other apps? How is it different from TikTok or YouTube Shorts? All the real answers, no fine print.</p>
-                <span class="go" data-i18n="hub.read">See the FAQ →</span>
+                <span class="go" data-i18n="hub.read_faq">See the FAQ →</span>
             </a>
         </div>
 
@@ -89,5 +100,6 @@
 
     <script src="../i18n.js"></script>
     <script src="hub-i18n.js"></script>
+    <script src="hub-i18n-full.js"></script>
 </body>
 </html>

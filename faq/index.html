@@ -30,6 +30,17 @@
         ]
     }
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Home","item":"https://smartok.app/"},
+            {"@type":"ListItem","position":2,"name":"Learning Hub","item":"https://smartok.app/hub/"},
+            {"@type":"ListItem","position":3,"name":"FAQ","item":"https://smartok.app/faq/"}
+        ]
+    }
+    </script>
 </head>
 <body class="hb-body">
 
@@ -56,47 +67,48 @@
     </nav>
 
     <main class="hb-wrap">
-        <span class="hb-kicker" data-i18n="faq.kicker">FAQ</span>
-        <h1 class="hb-h1" data-i18n="faq.h1">Frequently Asked Questions</h1>
-        <p class="hb-sub" data-i18n="faq.sub">Straight answers about SmarTok — no fine print, no marketing spin.</p>
+        <nav class="hb-crumbs" aria-label="Breadcrumb"><a href="/" data-i18n="hub.nav_home">Home</a> / <a href="/hub/" data-i18n="hub.nav_hub">Learning Hub</a> / <span data-i18n="fq.crumb">FAQ</span></nav>
+        <span class="hb-kicker" data-i18n="fq.kicker">FAQ</span>
+        <h1 class="hb-h1" data-i18n="fq.h1">Frequently Asked Questions</h1>
+        <p class="hb-sub" data-i18n="fq.sub">Straight answers about SmarTok — no fine print, no marketing spin.</p>
 
         <div class="hb-faq">
             <details open>
-                <summary>What is SmarTok?</summary>
-                <p>SmarTok (also searched as Smart Tok) is a short-video learning platform: a feed of entertaining educational videos — psychology, science, history, curiosities and stories — where every video must tell the truth, teach at least one thing, and contain zero trash entertainment. It also includes an AI tutor (SmartMentor), brain games and 1v1 duels (Smart Arcade), deep-dive articles (SmartBlogs), streaks, save vaults and focus tools (ScrollPulse).</p>
+                <summary data-i18n="fq.q1">What is SmarTok?</summary>
+                <p data-i18n="fq.a1">SmarTok (also searched as Smart Tok) is a short-video learning platform: a feed of entertaining educational videos — psychology, science, history, curiosities and stories — where every video must tell the truth, teach at least one thing, and contain zero trash entertainment. It also includes an AI tutor (SmartMentor), brain games and 1v1 duels (Smart Arcade), deep-dive articles (SmartBlogs), streaks, save vaults and focus tools (ScrollPulse).</p>
             </details>
             <details>
-                <summary>Is SmarTok free to use?</summary>
-                <p>Yes — SmarTok is free to download and use on Android via Google Play, with optional creator memberships and verified perks for extra features.</p>
+                <summary data-i18n="fq.q1b">Is SmarTok a school or an encyclopedia?</summary>
+                <p data-i18n-html="fq.a1b">No. It's for curious minds who want something real and worth their time — not a classroom or a textbook. Big or small, every video follows our 3 rules: truth, teach one thing, zero junk. Read more in <a href="/smartpost/manifesto/">The 3 Rules</a>.</p>
             </details>
             <details>
-                <summary>What languages does SmarTok support?</summary>
-                <p>SmarTok supports 10 languages including English, Spanish, French, German, Portuguese, Italian, Japanese, Chinese, Arabic and Hindi.</p>
+                <summary data-i18n="fq.q2">Is SmarTok free to use?</summary>
+                <p data-i18n="fq.a2">Yes — SmarTok is free to download and use on Android via Google Play, with optional creator memberships and verified perks for extra features.</p>
             </details>
             <details>
-                <summary>Does SmarTok block other apps?</summary>
-                <p>No. SmarTok doesn't block or restrict any other apps — it upgrades what you watch inside SmarTok itself so your scroll time leaves you smarter. Optional ScrollPulse focus tools can help you manage screen time mindfully.</p>
+                <summary data-i18n="fq.q3">What languages does SmarTok support?</summary>
+                <p data-i18n="fq.a3">SmarTok supports 10 languages including English, Spanish, French, German, Portuguese, Italian, Japanese, Chinese, Arabic and Hindi.</p>
             </details>
             <details>
-                <summary>How is SmarTok different from TikTok or YouTube Shorts?</summary>
-                <p>TikTok and YouTube Shorts optimize for watch time across all content types; SmarTok's feed is curated so 100% of videos are educational — every clip must teach one true thing. SmarTok also adds learning infrastructure like an AI tutor, brain games, streaks and save vaults. See our <a href="/blog/tiktok-vs-smartok/">honest TikTok vs. SmarTok comparison</a>.</p>
+                <summary data-i18n="fq.q4">Does SmarTok block other apps?</summary>
+                <p data-i18n="fq.a4">No. SmarTok doesn't block or restrict any other apps — it upgrades what you watch inside SmarTok itself so your scroll time leaves you smarter. Optional ScrollPulse focus tools can help you manage screen time mindfully.</p>
             </details>
             <details>
-                <summary>Is SmarTok like a school or an encyclopedia?</summary>
-                <p>No — it's for curious minds who want something real and worth their time. Big or small, every video follows our 3 rules: truth, teach one thing, zero junk. Read more in <a href="/smartpost/manifesto/">The 3 Rules</a>.</p>
+                <summary data-i18n="fq.q5">How is SmarTok different from TikTok or YouTube Shorts?</summary>
+                <p data-i18n-html="fq.a5">TikTok and YouTube Shorts optimize for watch time across all content types; SmarTok's feed is curated so 100% of videos are educational — every clip must teach one true thing. SmarTok also adds learning infrastructure like an AI tutor, brain games, streaks and save vaults. See our <a href="/blog/tiktok-vs-smartok/">honest TikTok vs. SmarTok comparison</a>.</p>
             </details>
             <details>
-                <summary>Where can I download SmarTok?</summary>
-                <p>SmarTok is available free on Google Play for Android, with web access at <a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a> and live focus stats at <a href="https://pulse.smartok.app" target="_blank" rel="noopener">pulse.smartok.app</a>.</p>
+                <summary data-i18n="fq.q6">Where can I download SmarTok?</summary>
+                <p data-i18n-html="fq.a6">SmarTok is available free on Google Play for Android, with web access at <a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a> and live focus stats at <a href="https://pulse.smartok.app" target="_blank" rel="noopener">pulse.smartok.app</a>.</p>
             </details>
             <details>
-                <summary>Who makes SmarTok?</summary>
-                <p>SmarTok is made by Jorge Rios and the team in Tampa, Florida, built on the belief that scrolling isn't the enemy — what it leaves in your head is. <a href="/about/">Read the full story</a>.</p>
+                <summary data-i18n="fq.q7">Who makes SmarTok?</summary>
+                <p data-i18n-html="fq.a7">SmarTok is made by Jorge Rios and the team in Tampa, Florida, built on the belief that scrolling isn't the enemy — what it leaves in your head is. <a href="/about/">Read the full story</a>.</p>
             </details>
         </div>
 
         <div class="hb-cta-box">
-            <p data-i18n="faq.cta_p">Still curious? Download SmarTok and see the feed yourself.</p>
+            <p data-i18n="fq.cta_p">Still curious? Download SmarTok and see the feed yourself.</p>
             <a class="hb-btn" href="https://play.google.com/store/apps/details?id=com.rios.smartok" target="_blank" rel="noopener" data-i18n="hub.cta_btn">Get the App</a>
         </div>
     </main>
@@ -104,14 +116,15 @@
     <footer class="hb-footer">
         <span data-i18n="hub.footer">© 2026 SmarTok — Learn. Share. Grow.</span>
         <div style="margin-top:10px">
-            <a href="/hub/">Learning Hub</a>
-            <a href="/blog/">Blog</a>
-            <a href="/tools/scroll-to-learning/">Calculator</a>
-            <a href="/about/">About</a>
+            <a href="/hub/" data-i18n="footer.hubLink">Learning Hub</a>
+            <a href="/blog/" data-i18n="footer.blogLink">Blog</a>
+            <a href="/tools/scroll-to-learning/" data-i18n="footer.calcLink">Calculator</a>
+            <a href="/about/" data-i18n="footer.aboutUs">About</a>
         </div>
     </footer>
 
     <script src="../i18n.js"></script>
     <script src="../hub/hub-i18n.js"></script>
+    <script src="../hub/hub-i18n-full.js"></script>
 </body>
 </html>
