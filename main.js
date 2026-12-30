@@ -264,12 +264,34 @@
             if (!targetEl) return;
 
             e.preventDefault();
-            var offsetTop = targetEl.offsetTop - 70;
+            var NAV_OFFSET = 70;
+            // Document-space top of the target, minus room for the fixed navbar.
+            // Recomputed on every check because content above the target can
+            // still grow during the smooth scroll (lazy images, video iframes
+            // injected by the showcase loader), which would otherwise leave
+            // the browser parked at a stale offset — the "click twice" bug.
+            var targetTop = function () {
+                return targetEl.getBoundingClientRect().top + window.pageYOffset - NAV_OFFSET;
+            };
 
             window.scrollTo({
-                top: offsetTop,
+                top: targetTop(),
                 behavior: 'smooth'
             });
+
+            // Once the smooth scroll arrives near the target, snap to the
+            // target's *current* position to absorb any late layout shift.
+            var tries = 0;
+            var poll = setInterval(function () {
+                var desired = targetTop();
+                var diff = Math.abs(window.pageYOffset - desired);
+                if (diff < 120 || ++tries > 24) {
+                    clearInterval(poll);
+                    if (diff > 4) {
+                        window.scrollTo({ top: desired, behavior: 'auto' });
+                    }
+                }
+            }, 250);
         });
     });
 

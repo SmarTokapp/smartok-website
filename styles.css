@@ -948,6 +948,12 @@ ul {
     z-index: 1;
 }
 
+/* Keep anchored sections clear of the fixed navbar even for native
+   hash jumps (before main.js hydrates or if JS is unavailable). */
+section[id] {
+    scroll-margin-top: 80px;
+}
+
 .about-container {
     max-width: 840px;
     margin: 0 auto;
