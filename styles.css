@@ -965,6 +965,19 @@ ul {
     margin-bottom: 20px;
 }
 
+.about-text a.about-more-link {
+    color: var(--accent-cyan);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 243, 255, 0.35);
+    transition: var(--transition-fast);
+}
+
+.about-text a.about-more-link:hover {
+    color: var(--text-primary);
+    border-bottom-color: var(--text-primary);
+}
+
 .about-stats {
     display: flex;
     justify-content: center;
