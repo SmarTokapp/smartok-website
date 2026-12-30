@@ -113,6 +113,8 @@
 'ab.h2_how':'仕組み','ab.p_how':'SmarTokは、インストールして他のアプリと同じように使う普通のアプリです。違いはフィードの中身です。回避策も、トリックも、他のアプリを監視する権限もありません。',
 'ab.how_gp_t':'Android――Google Play','ab.how_gp_d':'Androidスマホとタブレット向けにGoogle Playで無料ダウンロード。オプションのクリエイターメンバーシップと認証済み特典で追加機能がアンロックされます。',
 'ab.how_web_t':'Web――smart.smartok.app','ab.how_web_d':'ブラウザから<a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a>でSmarTokにアクセスできます。試すのにインストールは不要です。',
+'ab.how_play_t':'SmarTok Play: EduGames',
+'ab.how_play_d':'ブラウザで今すぐ遊べる教育数学パズルとゲーム。<a href="https://edugames.smartok.app/" target="_blank" rel="noopener">edugames.smartok.app</a>――インストール不要です。',
 'ab.h2_doesdont':'SmarTokがすること・しないこと','ab.does_t':'すること','ab.does_d':'ショート動画を楽しい学びに変えます。心理学、科学、歴史、好奇性、物語のすべてにわたり、すべての動画が本当のことを1つ教えます。さらにAIチューター、頭脳ゲーム、シリーズ、記憶に残す保存ボールトもあります。',
 'ab.doesnt_t':'しないこと','ab.doesnt_d':'<strong>アプリブロックはゼロ。</strong>SmarTokは他のアプリを制限も監視もしません。スクロール習慣と戦うのではなく、スクロールが支払うものをアップグレードします。ScrollPulseのようなスクリーンタイムツールはオプションで、SmarTokの中にあります。',
 'ab.h2_core':'3つの中核ルール','ab.p_core':'透明性がプロダクトです。すべての動画、記事、機能が同じ3つのルールに答えます。<a href="/smartpost/manifesto/">3つのルールのマニフェスト</a>に印刷され、キュレーションで実行されています。',

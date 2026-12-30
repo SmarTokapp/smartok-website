@@ -151,6 +151,8 @@ hi: {
 'ab.how_gp_d':'Android फ़ोन और टैबलेट के लिए Google Play पर मुफ़्त डाउनलोड। वैकल्पिक क्रिएटर मेंबरशिप और वेरिफ़ाइड पर्क्स अतिरिक्त फ़ीचर अनलॉक करते हैं।',
 'ab.how_web_t':'Web — smart.smartok.app',
 'ab.how_web_d':'ब्राउज़र से <a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a> पर SmarTok तक पहुँचें — आज़माने के लिए इंस्टॉल की ज़रूरत नहीं।',
+'ab.how_play_t':'SmarTok Play: EduGames',
+'ab.how_play_d':'मुफ्त शैक्षिक गणित पहेलियाँ और गेम्स जिन्हें आप अभी अपने ब्राउज़र में <a href="https://edugames.smartok.app/" target="_blank" rel="noopener">edugames.smartok.app</a> पर खेल सकते हैं — इंस्टॉल की ज़रूरत नहीं।',
 'ab.h2_doesdont':'SmarTok क्या करता है — और क्या नहीं',
 'ab.does_t':'यह क्या करता है',
 'ab.does_d':'शॉर्ट-फ़ॉर्म वीडियो को मनोरंजक सीख में बदलता है: हर वीडियो मनोविज्ञान, विज्ञान, इतिहास, जिज्ञासाओं और कहानियों में एक सच्ची चीज़ सिखाता है — साथ में AI ट्यूटर, ब्रेन गेम्स, स्ट्रीक्स और सेव वॉल्ट्स ताकि यह टिके।',

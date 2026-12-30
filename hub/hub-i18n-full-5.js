@@ -95,6 +95,8 @@ zh: {
 'ab.h2_how':'运作方式','ab.p_how':'SmarTok是一个普通应用，你像使用任何其他应用一样安装和使用它——区别在于信息流里有什么。没有变通办法、没有窍门、没有监控你其他应用的权限。',
 'ab.how_gp_t':'Android——Google Play','ab.how_gp_d':'在Google Play免费下载，适用于Android手机和平板。可选的创作者会员和认证特权可解锁额外功能。',
 'ab.how_web_t':'Web——smart.smartok.app','ab.how_web_d':'在浏览器中通过<a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a>访问SmarTok——无需安装即可试用。',
+'ab.how_play_t':'SmarTok Play: EduGames',
+'ab.how_play_d':'免费的教育数学益智游戏和益智玩具，现在就可以在浏览器中通过<a href="https://edugames.smartok.app/" target="_blank" rel="noopener">edugames.smartok.app</a>畅玩——无需安装。',
 'ab.h2_doesdont':'SmarTok做什么——不做什么','ab.does_t':'它做什么','ab.does_d':'把短视频变成有趣的学习：每个视频教你一件真实的事，涵盖心理学、科学、历史、冷知识和故事——外加AI导师、益智游戏、系列和保存保险库让它留存。','ab.doesnt_t':'它不做什么','ab.doesnt_d':'<strong>零应用屏蔽。</strong>SmarTok从不限制、监控或控制你的其他应用。它不对抗你的刷视频习惯——它升级刷视频能换来的东西。ScrollPulse等屏幕时间工具是可选的，并且位于SmarTok内部。',
 'ab.h2_core':'三条核心规则','ab.p_core':'透明即产品。每个视频、文章和功能都遵循同样的三条规则——它们印在<a href="/smartpost/manifesto/">三条规则宣言</a>中，并在筛选中执行：',
 'ab.core1_t':'1. 说真话','ab.core1_d':'没有互动诱饵式的谎言，没有编造的断言。无法验证的就不会发布。','ab.core2_t':'2. 至少教会你一件事','ab.core2_d':'每个视频都让你带走一个真实的观点——一个事实、一个机制、一个有教益的故事。','ab.core3_t':'3. 零垃圾娱乐','ab.core3_d':'没有填充内容，没有空洞的刺激，没有只为留住你拇指而存在的内容。',
