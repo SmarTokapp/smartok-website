@@ -112,7 +112,6 @@
 'ab.li_not3':'<strong>講義の代替ではありません。</strong>ショート動画は入口です。もっと深く知りたくなったらSmartMentorとSmartBlogsが掘り下げます。',
 'ab.h2_how':'仕組み','ab.p_how':'SmarTokは、インストールして他のアプリと同じように使う普通のアプリです。違いはフィードの中身です。回避策も、トリックも、他のアプリを監視する権限もありません。',
 'ab.how_gp_t':'Android――Google Play','ab.how_gp_d':'Androidスマホとタブレット向けにGoogle Playで無料ダウンロード。オプションのクリエイターメンバーシップと認証済み特典で追加機能がアンロックされます。',
-'ab.how_amz_t':'Android――Amazon Appstore','ab.how_amz_d':'Fireタブレットやデバイス向けにAmazon Appstoreでも利用できます。',
 'ab.how_web_t':'Web――smart.smartok.app','ab.how_web_d':'ブラウザから<a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a>でSmarTokにアクセスできます。試すのにインストールは不要です。',
 'ab.h2_doesdont':'SmarTokがすること・しないこと','ab.does_t':'すること','ab.does_d':'ショート動画を楽しい学びに変えます。心理学、科学、歴史、好奇性、物語のすべてにわたり、すべての動画が本当のことを1つ教えます。さらにAIチューター、頭脳ゲーム、シリーズ、記憶に残す保存ボールトもあります。',
 'ab.doesnt_t':'しないこと','ab.doesnt_d':'<strong>アプリブロックはゼロ。</strong>SmarTokは他のアプリを制限も監視もしません。スクロール習慣と戦うのではなく、スクロールが支払うものをアップグレードします。ScrollPulseのようなスクリーンタイムツールはオプションで、SmarTokの中にあります。',

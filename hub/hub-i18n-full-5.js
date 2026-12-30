@@ -94,7 +94,6 @@ zh: {
 'ab.h2_not':'我们不是什么','ab.li_not1':'<strong>不是应用屏蔽器。</strong>我们不阻止你打开其他应用——我们让这个应用值得你花那些分钟。','ab.li_not2':'<strong>不是学校。</strong>没有作业、成绩或内疚。好奇心就是课程。','ab.li_not3':'<strong>不是讲座的替代品。</strong>短视频是入口；当你想深入时，SmartMentor和SmartBlogs会继续挖掘。',
 'ab.h2_how':'运作方式','ab.p_how':'SmarTok是一个普通应用，你像使用任何其他应用一样安装和使用它——区别在于信息流里有什么。没有变通办法、没有窍门、没有监控你其他应用的权限。',
 'ab.how_gp_t':'Android——Google Play','ab.how_gp_d':'在Google Play免费下载，适用于Android手机和平板。可选的创作者会员和认证特权可解锁额外功能。',
-'ab.how_amz_t':'Android——Amazon Appstore','ab.how_amz_d':'也可在Amazon Appstore上用于Fire平板和设备。',
 'ab.how_web_t':'Web——smart.smartok.app','ab.how_web_d':'在浏览器中通过<a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a>访问SmarTok——无需安装即可试用。',
 'ab.h2_doesdont':'SmarTok做什么——不做什么','ab.does_t':'它做什么','ab.does_d':'把短视频变成有趣的学习：每个视频教你一件真实的事，涵盖心理学、科学、历史、冷知识和故事——外加AI导师、益智游戏、系列和保存保险库让它留存。','ab.doesnt_t':'它不做什么','ab.doesnt_d':'<strong>零应用屏蔽。</strong>SmarTok从不限制、监控或控制你的其他应用。它不对抗你的刷视频习惯——它升级刷视频能换来的东西。ScrollPulse等屏幕时间工具是可选的，并且位于SmarTok内部。',
 'ab.h2_core':'三条核心规则','ab.p_core':'透明即产品。每个视频、文章和功能都遵循同样的三条规则——它们印在<a href="/smartpost/manifesto/">三条规则宣言</a>中，并在筛选中执行：',

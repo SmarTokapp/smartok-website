@@ -149,8 +149,6 @@ hi: {
 'ab.p_how':'SmarTok एक सामान्य ऐप है जिसे आप किसी भी दूसरे की तरह इंस्टॉल और इस्तेमाल करते हैं — फ़र्क फ़ीड के अंदर की चीज़ों में है। न कोई समझौता, न कोई चाल, न दूसरे ऐप्स पर नज़र रखने की कोई अनुमति।',
 'ab.how_gp_t':'Android — Google Play',
 'ab.how_gp_d':'Android फ़ोन और टैबलेट के लिए Google Play पर मुफ़्त डाउनलोड। वैकल्पिक क्रिएटर मेंबरशिप और वेरिफ़ाइड पर्क्स अतिरिक्त फ़ीचर अनलॉक करते हैं।',
-'ab.how_amz_t':'Android — Amazon Appstore',
-'ab.how_amz_d':'Fire टैबलेट और डिवाइस के लिए Amazon Appstore पर भी उपलब्ध है।',
 'ab.how_web_t':'Web — smart.smartok.app',
 'ab.how_web_d':'ब्राउज़र से <a href="https://smart.smartok.app" target="_blank" rel="noopener">smart.smartok.app</a> पर SmarTok तक पहुँचें — आज़माने के लिए इंस्टॉल की ज़रूरत नहीं।',
 'ab.h2_doesdont':'SmarTok क्या करता है — और क्या नहीं',
